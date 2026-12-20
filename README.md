@@ -1,10 +1,31 @@
-- 👋 Hi, I’m @creative-moscow
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Creative Moscow
 
-<!---
-creative-moscow/creative-moscow is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Full-stack Web Developer · AI-assisted Development
+
+Разрабатываю, развиваю и поддерживаю веб-проекты для бизнеса. Работаю с корпоративными сайтами, веб-приложениями, внутренними сервисами и интеграциями. Занимаюсь всем циклом работы — от проектирования и разработки до запуска, оптимизации и сопровождения.
+
+## Чем занимаюсь
+
+- Разработка веб-приложений, API и административных интерфейсов.
+- Интеграция платёжных систем и сторонних сервисов.
+- Поддержка и модернизация существующих проектов на PHP и MySQL.
+- Оптимизация производительности, технический аудит и адаптивная вёрстка.
+- Автоматизация рабочих процессов и обработки данных с помощью AI-инструментов.
+
+## Технологии
+
+| Направление | Стек |
+| --- | --- |
+| Backend | PHP · Laravel · REST API |
+| Frontend | HTML · CSS · JavaScript · Tailwind CSS · Vite |
+| Databases | MySQL |
+| Development | Git · GitHub · Composer · npm |
+| AI & Automation | OpenAI Codex · Python · PowerShell |
+
+## Сферы проектов
+
+Автомобильный бизнес, юридические услуги, корпоративные сайты, онлайн-сервисы и внутренние бизнес-системы.
+
+## Сейчас
+
+Изучаю и внедряю AI-агентов в разработку, тестирование, аудит кода и автоматизацию повторяющихся задач. Уделяю внимание надёжности, безопасности и удобству сопровождения проектов.
